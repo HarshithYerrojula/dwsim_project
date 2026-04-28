@@ -1,0 +1,20 @@
+Best Model: Random Forest
+
+Final Performance Metrics:
+R² Score: 0.9999
+MAE: 0.0137
+RMSE: 0.0314
+
+Sample Prediction vs Actual:
+Predicted values closely match actual values as observed in predicted_vs_actual plot.
+
+Observations:
+- Random Forest outperformed all models due to its ability to capture nonlinear relationships.
+- Linear Regression underfit due to linear assumptions.
+- SVM showed moderate performance.
+- Neural Network failed due to convergence issues.
+- Model predictions are physically consistent with distillation behavior.
+- Increasing reflux ratio results in increased distillate purity.
+
+Conclusion:
+Random Forest is the most reliable and robust model for this system.
